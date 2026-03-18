@@ -10,5 +10,5 @@ pandas==2.2.2
 adjustText==1.2.0
 emoji==2.12.1
 seaborn==0.13.2
-nltk==3.9.1
+nltk==3.9.3
 fireworks-ai==0.15.0
